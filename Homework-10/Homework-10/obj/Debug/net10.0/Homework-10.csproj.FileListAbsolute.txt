@@ -1,0 +1,16 @@
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.AssemblyInfoInputs.cache
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.AssemblyInfo.cs
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.csproj.CoreCompileInputs.cache
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\bin\Debug\net10.0\Homework-10.exe
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\bin\Debug\net10.0\Homework-10.deps.json
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\bin\Debug\net10.0\Homework-10.runtimeconfig.json
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\bin\Debug\net10.0\Homework-10.dll
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\bin\Debug\net10.0\Homework-10.pdb
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.sourcelink.json
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.dll
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\refint\Homework-10.dll
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.pdb
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework-10.genruntimeconfig.cache
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\ref\Homework-10.dll
+C:\Users\ZEYNEP\source\repos\Homework-10\Homework-10\obj\Debug\net10.0\Homework.FFCEE35A.Up2Date
